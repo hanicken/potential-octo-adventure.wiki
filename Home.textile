@@ -1,3 +1,61 @@
-Linked!!!
 
-https://github.com/hanicken/potential-octo-adventure/wiki/wsCall
+public class TestAlll {
+
+	static {
+	int b = 2; 
+	int result;
+	System.out.println("******************");
+	end:
+	for(int a=0 ; a<10;a++){
+		if(a < b){
+			System.out.println("LESS");
+			result = b;
+		}else{
+			System.out.println("MAYOR");
+			result = a;
+			break end;
+		}
+
+
+	}
+	
+	System.out.println("******************");
+	int a = 1;
+	result = a < b ? a : b;
+	System.out.println(result);
+	
+	}
+	
+	@SuppressWarnings("unused")
+	public static void main(String[] args){
+		System.out.println("DONE");
+
+		
+		boolean[] all = { false, true };
+		for (boolean a : all) {
+			for (boolean b: all) {
+				boolean c = a ^ b;
+				System.out.println(a + " ^ " + b + " = " + c);
+			}
+		}
+		
+		int[] list={1,2,3,4,5,1,2,3,4,5};
+		for(int i : list){
+			System.out.println(i);
+		}
+		
+		System.out.println("******************");
+
+		for (int a : list) {
+			for (int b: list) {
+				int c = a ^ b;
+				System.out.println(a + " ^ " + b + " = " + c);
+			}
+		}
+		
+	}
+	
+	
+
+	
+}
